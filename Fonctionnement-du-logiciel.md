@@ -1,0 +1,28 @@
+## Indexation
+- `python3 wordmapper [dossier] -o [output] --zip="" --algo [algorithme]` 
+
+[dossier] = dossier avec les documents `latimes`
+
+[output] = dossier pour enregistrer les fichier après l'indexation (VOC et PL)
+
+--zip = compression à faire à la fin
+
+[algorithme] = algorithme souhaité pour l'indexation (à definir)
+
+- `python3 wordmapper -add [dossier] -o [output] `
+
+[dossier] = dossier avec documents à ajouter dans le dictionnaire
+
+[output] = dossier pour enregistrer les fichier après l'indexation (VOC et PL), il peut déjà exister
+
+## Query
+- `python3 wordtraveller [dossierMapper] [query] -n [nombreResultat]`
+- `python3 wordtraveller [dossierMapper] -file [file] -n [nombreResultat]`
+
+[dossierMapper] = dossier avec les fichier VOC et PL résultat de l'indexation
+
+[query] = requête des termes separés par un virgule. Ex: `voiture,maison`
+
+[nombreResultat] = nombre de résultats souhaité de documents
+
+[file] = fichier avec un nombre de mots pour la requête (à definir la structure de ce fichier)
