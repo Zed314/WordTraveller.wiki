@@ -1,5 +1,5 @@
 ## Indexation
-- `python3 wordmapper [dossier] -o [output] --zip="" --algo [algorithme]` 
+- `python3 wordmapper -f [dossier] -o [output] --zip="" --algo [algorithme]` 
 
 [dossier] = dossier avec les documents `latimes`
 
@@ -16,8 +16,8 @@
 [output] = dossier pour enregistrer les fichier après l'indexation (VOC et PL), il peut déjà exister
 
 ## Query
-- `python3 wordtraveller [dossierMapper] [query] -n [nombreResultat]`
-- `python3 wordtraveller [dossierMapper] -file [file] -n [nombreResultat]`
+- `python3 wordtraveller -f [dossierMapper] [query] -n [nombreResultat]`
+- `python3 wordtraveller -f [dossierMapper] -file [file] -n [nombreResultat]`
 
 [dossierMapper] = dossier avec les fichier VOC et PL résultat de l'indexation
 
