@@ -16,7 +16,7 @@
 [output] = dossier pour enregistrer les fichier après l'indexation (VOC et PL), il peut déjà exister
 
 ## Query
-- `python3 wordtraveller -f [dossierMapper] [query] -n [nombreResultat]`
+- `python3 wordtraveller -f [dossierMapper] -q [query] -n [nombreResultat]`
 - `python3 wordtraveller -f [dossierMapper] -file [file] -n [nombreResultat]`
 
 [dossierMapper] = dossier avec les fichier VOC et PL résultat de l'indexation
