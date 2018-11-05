@@ -1,7 +1,9 @@
 ## Indexation
-- `python3 wordmapper -d [dossier] -o [output] --zip="" --algo [algorithme]` 
+- `python3 wordmapper -d [dossier] -f [filename] -o [output] --zip="" --algo [algorithme]` 
 
 [dossier] = dossier avec les documents `latimes`
+
+[filename] = nom de fichier pour enregistrer les fichier après l'indexation
 
 [output] = dossier pour enregistrer les fichier après l'indexation (VOC et PL)
 
