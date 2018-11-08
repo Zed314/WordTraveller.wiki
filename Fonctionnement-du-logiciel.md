@@ -18,8 +18,8 @@
 [output] = dossier pour enregistrer les fichier après l'indexation (VOC et PL), il peut déjà exister
 
 ## Query
-- `python3 wordtraveller -d [dossierMapper] -q [query] -n [nombreResultat]`
-- `python3 wordtraveller -d [dossierMapper] --file [file] -n [nombreResultat]`
+- `python3 wordtraveller -d [dossierMapper] -q [query] -n [nombreResultat] --algo [algorithme]`
+- `python3 wordtraveller -d [dossierMapper] --file [file] -n [nombreResultat] --algo [algorithme]`
 
 [dossierMapper] = dossier avec les fichier VOC et PL résultat de l'indexation
 
@@ -28,3 +28,5 @@
 [nombreResultat] = nombre de résultats souhaité de documents
 
 [file] = fichier avec un nombre de mots pour la requête (à definir la structure de ce fichier)
+
+[algorithme] = algorithme souhaité pour la recherche (à definir)
