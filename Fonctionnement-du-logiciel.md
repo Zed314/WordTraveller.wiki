@@ -7,13 +7,10 @@ Paramètre       | Description
 -f [filename]   | nom de fichier pour enregistrer les fichier après l'indexation. Nom arbitraire à choisir par l'utilisateur. 
 -o [output] | dossier pour enregistrer les fichier après l'indexation (VOC et PL)
 --zip="" | compression à faire à la fin. 
+--partial [granularité] | créer les fichiers par réunion de plusieurs fichiers avec une granularité de documents choisie. Valeur conseillée : `1000`. 
+--stemmer | activer stemmer. Stemmer désactivé par défaut. 
+--randomindexing | activer indexation avec random indexing. 
 
-
-- `python3 wordmapper -add [dossier] -o [output] `
-
-[dossier] = dossier avec documents à ajouter dans le dictionnaire
-
-[output] = dossier pour enregistrer les fichier après l'indexation (VOC et PL), il peut déjà exister
 
 ## Query
 - `python3 wordtraveller -d [dossierMapper] -f [input file] -q [query] -n [nombreResultat] --algo [algorithme] --view [typeDeVue] --vpath [vpath]`
