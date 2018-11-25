@@ -13,7 +13,7 @@ Paramètre       | Description
 
 
 ## Query
-- `python3 -m wordtraveller.wordexplorer  -f [filename] [-d [dossierMapper]] -q [query] [-n [nombreResultat]] [--algo [algorithme]] [--view [typeDeVue]] [--vpath [vpath]] [--improvedrequest]` 
+- `python3 -m wordtraveller.wordexplorer  -f [filename] [-d [dossierMapper]] -q [query] [-n [nombreResultat]] [--algo [algorithme]] [--view [typeDeVue]] [--vpath [vpath]] [--improvedquery]` 
 
 
 Paramètre       | Description     
@@ -25,4 +25,4 @@ Paramètre       | Description
 --algo [algo] | algorithme souhaité pour la rêquete. Options possibles : `naive`, `fagins` ou `faginsTA`
 --view [V] | type de visualisation. Options possible: `simple` ou `fullText`. Défaut: `simple`
 --vpath [path] | source des fichier latimes pour l'option `--view fullText`
---improvedrequest | activer recherche de synonymes pour l'amélioration de la requête.
+--improvedquery | activer recherche de synonymes pour l'amélioration de la requête.
