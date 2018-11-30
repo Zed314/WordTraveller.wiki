@@ -1,3 +1,4 @@
+# Fonctionnement du logiciel
 ## Indexation
 `python3 -m wortraveller.wordmapper -d [dossier] -f [filename] [-o [output]] [--zip=""] [--partial [granularité]] [--stemmer] [--randomindexing]` 
 
