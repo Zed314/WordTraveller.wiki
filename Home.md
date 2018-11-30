@@ -19,7 +19,7 @@ Paramètre       | Description
 
 Paramètre       | Description     
 --------------- |-------------
--f [filename]   | nom du ficher où sont stoké les fichiers indexés. 
+-f [filename]   | nom du fichers indexés. 
 -d [dossierMapper] | dossier avec les fichier VOC et PL résultat de l'indexation. Défaut : `./workspace/`
 -q [query]   |  requête des termes separés par une virgule. Ex: `voiture,maison` 
 -n [nombre] | nombre de résultats souhaité de documents. Défaut : `3`.
@@ -27,3 +27,16 @@ Paramètre       | Description
 --view [V] | type de visualisation. Options possible: `simple` ou `fullText`. Défaut: `simple`
 --vpath [path] | source des fichier latimes pour l'option `--view fullText`
 --improvedquery | activer recherche de synonymes pour l'amélioration de la requête.
+
+## Recherche de synonymes
+Atention: Il faut que avant d'utiliser ce module, l'indexation avec `--randomindexing` soit faite
+
+`python3 -m wordtraveller.randomIndexingFindSynonym -n [nombre] -d [workspace] -f [filename] -t [term] [--stemmer]`
+
+Paramètre       | Description     
+--------------- |-------------
+-n [nombre]   | nombre de termes souhaité en résultat. 
+-d [workspace] | dossier avec les fichiers .vori et .ri résultat de l'indexation. Défaut : `./workspace/`
+-f [filename]   |  nom du fichers indexés. 
+-t [term] | requête contenant le terme (juste un terme).
+--stemmer | activer stemmer. Stemmer désactivé par défaut.
