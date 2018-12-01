@@ -49,6 +49,7 @@ Paramètre       | Description
 Paramètre       | Description     
 --------------- |-------------
 -n [nombre]   | nombre de termes souhaité en résultat. 
--d [workspace] | dossier avec les documents. Défaut : `./data/latimes/`.(paramètre optionnel, quand il est présent, un nouveau modèle va être rentraîner. Sinon chercher le synonyme dans un modèle existant. )
--f [filename]   |  nom du modèle entraîné. 
+-d [workspace] | dossier avec les documents. Défaut : `./data/latimes/`.( Paramètre optionnel. Quand il est présent, un nouveau modèle va être rentraîner. Sinon chercher le synonyme dans un modèle existant. )
+-f [filename]   |  nom du modèle entraîné.
 -t [term] | requête contenant le terme (juste un terme).
+
