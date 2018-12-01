@@ -29,6 +29,7 @@ Paramètre       | Description
 --improvedquery | activer recherche de synonymes pour l'amélioration de la requête.
 
 ## Recherche de synonymes
+### Approche Random Indexing
 Atention: Il faut que avant d'utiliser ce module, l'indexation avec `--randomindexing` soit faite
 
 `python3 -m wordtraveller.randomIndexingFindSynonym -n [nombre] -d [workspace] -f [filename] -t [term] [--stemmer]`
@@ -40,3 +41,14 @@ Paramètre       | Description
 -f [filename]   |  nom du fichers indexés. 
 -t [term] | requête contenant le terme (juste un terme).
 --stemmer | activer stemmer. Stemmer désactivé par défaut.
+
+### Approche Word2Vec
+
+`python3 -m wordtraveller.findsynonym -n [nombre] -d [data] -f [filename] -t [term]`
+
+Paramètre       | Description     
+--------------- |-------------
+-n [nombre]   | nombre de termes souhaité en résultat. 
+-d [workspace] | dossier avec les documents. Défaut : `./data/latimes/`.(paramètre optionnel, quand il est présent, un nouveau modèle va être rentraîner. Sinon chercher le synonyme dans un modèle existant. )
+-f [filename]   |  nom du modèle entraîné. 
+-t [term] | requête contenant le terme (juste un terme).
